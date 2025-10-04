@@ -1,0 +1,78 @@
+
+body {
+  margin: 0;
+  background-color: #000;
+}
+
+.spotify-footer {
+  background-color: #121212;
+  color: #b3b3b3;
+  padding: 50px 30px 20px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #222;
+}
+
+.column {
+  flex: 1 1 180px;
+  margin: 10px 20px;
+}
+
+.column h4 {
+  color: #fff;
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+.column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.column ul li {
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.column ul li:hover {
+  text-decoration: underline;
+  color: #fff;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-icons i {
+  color: #fff;
+  font-size: 18px;
+  background-color: #222;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.social-icons i:hover {
+  background-color: #333;
+}
+
+.footer-bottom {
+  text-align: left;
+  margin-top: 20px;
+  font-size: 13px;
+  max-width: 1200px;
+  margin: 20px auto 0;
+}
